@@ -1,61 +1,242 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+LaraPress adalah aplikasi blog sederhaana yang dibuat dengan Laravel 12 Proyek ini dibuat untuk tujuan pembelajaran dan pengembangan keterampilan
+<img width="1365" height="631" alt="Screenshot 2025-10-03 155501 1" src="https://github.com/user-attachments/assets/c51a190c-27da-4b46-a516-e4f905804c3e" />
+Halaman Utama LaraPress
+<img width="1365" height="629" alt="Screenshot 2025-10-03 155541 1" src="https://github.com/user-attachments/assets/4ba44ebc-bfc0-4d12-8e24-01c43666553c" />
+Halaman Tentang Kami
+<img width="1365" height="629" alt="Screenshot 2025-10-03 155635 1" src="https://github.com/user-attachments/assets/4e6b3938-61ee-4791-a60a-0743d606b4ed" />
+Halaman Kontak Kami
+Tujuan
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+    Memahami alur kerja Laravel (request → routing → controller → view → response)
 
-## About Laravel
+    Menginstal Laravel dengan benar
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+    Membuat routing, controller, dan view sederhana
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+    Berinteraksi dengan database (CRUD dasar)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+    Mengenal struktur direktori Laravel dan fungsinya
 
-## Learning Laravel
+Fitur yang sudah diimplementasikan
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+    Halaman Utama
+        Mengubah tampilan default Laravel menjadi halaman sederhana
+        Menampilkan judul "Selamat Datang di LaraPress"
+        Struktur HTML yang bersih dan minimal
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+    Halaman Tentang Kami
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+    Route: /tentang-kami
+    Menampilkan informasi tentang LaraPress
+    Menjelaskan tujuan proyek sebagai pembelajaran Laravel 12
 
-## Laravel Sponsors
+    Halaman Kontak Kami
+        Route : /Kontak-kami
+        Menampilkan informasi berupa no. telp, email dan alamat
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Struktur File Yang dibuat dan Modifikasi
 
-### Premium Partners
+    resources/views/welcome.blade.php
+        Mengubah tampilan default Laravel yang kompleks menjadi struktur HTML sederhana
+        Menampilkan pesan sambutan untuk pengunjung blog
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+    resources/views/about.blade.php (BARU)
+        File view baru untuk halaman "Tentang Kami"
+        Berisi informasi tentang LaraPress sebagai proyek pembelajaran
 
-## Contributing
+    routes/web.php
+        Menambahkan route baru /tentang-kami yang mengarah ke view about.blade.php
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+    resources/views/contact.blade.php
+        file view baru untuk halaman "Kontak kami"
+        berisi informasi alamat, no.telp dan email
 
-## Code of Conduct
+Langkah - Langkah Implementasi:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+1. Modifikasi Halaman Utama
+   <!DOCTYPE html>
+<html>
+<head>
+    <title>Selamat Datang di LaraPress</title>
+    <style>body {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            background: linear-gradient(90deg, #5ffaffff, #5ffaffff);
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
 
-## Security Vulnerabilities
+        h1 {
+            margin-top: 100px;
+            font-size: 36px;
+        }
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+        p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
 
-## License
+        .button-container {
+            margin-top: 20px;
+        }
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+        .btn-link {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            background-color: #fdfce8;
+            color: black;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-link:hover {
+            background-color: #2563eb;
+      }
+    </style>
+</head>
+<body>
+    <h1>Selamat Datang di Blog LaraPress</h1>
+    <p>Ini adalah halaman utama dari aplikasi blog kita.</p>
+    <a href="/tentang-kami">Lihat Halaman Tentang Kami</a>
+    <a href="/contact-kami">Kontak Kami</a>
+</body>
+</html>
+
+2. Membuat Route Baru
+   <?php
+
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+
+Route::get('/tentang-kami', function () {
+    return view('about'); // Kita akan menampilkan view bernama 'about'
+});
+
+
+Route::get('/contact-kami', function () {
+    return view('contact'); // Kita akan menampilkan view bernama 'kontak'
+});
+
+3. Membuat View About
+    h1 {
+            margin-top: 100px;
+            font-size: 36px;
+        }
+
+        p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        .button-container {
+            margin-top: 20px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            background-color: #fdfce8;
+            color: black;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-link:hover {
+            background-color: #2563eb;
+      }
+    </style>
+
+    4. Membuat View Welcome
+         h1 {
+            margin-top: 100px;
+            font-size: 36px;
+        }
+
+        p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        .button-container {
+            margin-top: 20px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            background-color: #fdfce8;
+            color: black;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-link:hover {
+            background-color: #2563eb;
+      }
+    </style>
+
+    5.  h1 {
+            margin-top: 100px;
+            font-size: 36px;
+        }
+
+        p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .button-container {
+            margin-top: 30px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            background-color: #fdfce8;
+            color: black;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-link:hover {
+            background-color: #2563eb;
+            color: white;
+        }
+    </style>
+
+   Kontak Kami
+     <p>Silakan hubungi kami melalui informasi di bawah ini:</p>
+
+    <div class="contact-info">
+        <p>📧 Email: powepuff@larapress.com</p>
+        <p>📞 Telepon: +62 812-3456-7890</p>
+        <p>📍 Alamat: Jl. Budi Krama No.10, Jakarta</p>
+    </div>
+
+    <div class="button-container">
+        <a href="/" class="btn-link">Kembali ke Beranda</a>
+    </div>
+</body>
